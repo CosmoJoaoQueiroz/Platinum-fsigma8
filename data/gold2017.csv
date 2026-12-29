@@ -1,0 +1,19 @@
+index,z,fsigma8,err,Omega_m_fid,dataset,reference
+1,0.02,0.428,0.0465,0.3,6dFGS+SnIa,Huterer:2016uyq
+2,0.02,0.398,0.065,0.3,SnIa+IRAS,Turnbull:2011ty;Hudson:2012gt
+3,0.02,0.314,0.048,0.266,2MRS,Davis:2010sw;Hudson:2012gt
+4,0.1,0.37,0.13,0.3,SDSS-veloc,Feix:2015dla
+5,0.15,0.49,0.145,0.31,SDSS-MGS,Howlett:2014opa
+6,0.17,0.51,0.06,0.3,2dFGRS,Song:2008qt
+7,0.18,0.36,0.09,0.27,GAMA,Blake:2013nif
+8,0.38,0.44,0.06,0.27,GAMA,Blake:2013nif
+9,0.25,0.3512,0.0583,0.276,SDSS-LRG-200,Samushia:2011cs
+10,0.37,0.4602,0.0378,0.276,SDSS-LRG-200,Samushia:2011cs
+11,0.32,0.384,0.095,0.274,BOSS-LOWZ,Sanchez:2013tga
+12,0.59,0.488,0.06,0.307115,SDSS-CMASS,Chuang:2013wga
+13,0.44,0.413,0.08,0.27,WiggleZ,Blake:2012pj
+14,0.6,0.39,0.063,0.27,WiggleZ,Blake:2012pj
+15,0.73,0.437,0.072,0.27,WiggleZ,Blake:2012pj
+16,0.6,0.55,0.12,0.3,VIPERS PDR2,Pezzotta:2016gbo
+17,0.86,0.4,0.11,0.3,VIPERS PDR2,Pezzotta:2016gbo
+18,1.4,0.482,0.116,0.27,FastSound,Okumura:2015lvp
